@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: change-colours-later
+expected_outcome: |
+  Updates the same page, keeps the entries, and says so.
